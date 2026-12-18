@@ -1,0 +1,220 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0xDC97144D5BD8B983",
+      "device": "xc7a100tcsg324-1",
+      "gen_directory": "../../../../pr2hp_platform.gen/sources_1/bd/design_1",
+      "name": "design_1",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "None",
+      "tool_version": "2023.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "microblaze_mcs_0": "",
+      "pr1hp_0": "",
+      "pr2hp_0": ""
+    },
+    "interface_ports": {
+      "usb_uart": {
+        "mode": "Master",
+        "vlnv_bus_definition": "xilinx.com:interface:uart:1.0",
+        "vlnv": "xilinx.com:interface:uart_rtl:1.0",
+        "port_maps": {
+          "RxD": {
+            "physical_name": "usb_uart_rxd",
+            "direction": "I"
+          },
+          "TxD": {
+            "physical_name": "usb_uart_txd",
+            "direction": "O"
+          }
+        }
+      }
+    },
+    "ports": {
+      "clk100": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "design_1_clock_rtl",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0"
+          }
+        }
+      },
+      "rst_n": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW"
+          }
+        }
+      },
+      "sseg": {
+        "direction": "O",
+        "left": "7",
+        "right": "0"
+      },
+      "an": {
+        "direction": "O",
+        "left": "7",
+        "right": "0"
+      },
+      "sout": {
+        "direction": "O"
+      }
+    },
+    "components": {
+      "microblaze_mcs_0": {
+        "vlnv": "xilinx.com:ip:microblaze_mcs:3.0",
+        "xci_name": "design_1_microblaze_mcs_0_0",
+        "xci_path": "ip\\design_1_microblaze_mcs_0_0\\design_1_microblaze_mcs_0_0.xci",
+        "inst_hier_path": "microblaze_mcs_0",
+        "parameters": {
+          "CLK_BOARD_INTERFACE": {
+            "value": "Custom"
+          },
+          "DEBUG_ENABLED": {
+            "value": "1"
+          },
+          "GPO1_SIZE": {
+            "value": "8"
+          },
+          "MEMSIZE": {
+            "value": "131072"
+          },
+          "RESET_BOARD_INTERFACE": {
+            "value": "Custom"
+          },
+          "UART_BAUDRATE": {
+            "value": "115200"
+          },
+          "UART_BOARD_INTERFACE": {
+            "value": "usb_uart"
+          },
+          "USE_BOARD_FLOW": {
+            "value": "true"
+          },
+          "USE_GPO1": {
+            "value": "1"
+          }
+        },
+        "interface_ports": {
+          "UART": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:uart:1.0",
+            "vlnv": "xilinx.com:interface:uart_rtl:1.0"
+          },
+          "GPIO1": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:gpio:1.0",
+            "vlnv": "xilinx.com:interface:gpio_rtl:1.0",
+            "parameters": {
+              "C_GPI1_INTERRUPT": {
+                "value": "0"
+              },
+              "C_GPI1_SIZE": {
+                "value": "32"
+              },
+              "C_GPO1_INIT": {
+                "value": "0x00000000"
+              },
+              "C_GPO1_SIZE": {
+                "value": "8"
+              },
+              "C_USE_GPI1": {
+                "value": "0"
+              },
+              "C_USE_GPO1": {
+                "value": "1"
+              }
+            }
+          }
+        }
+      },
+      "pr1hp_0": {
+        "vlnv": "ulpgc.es:user:pr1hp:1.0",
+        "xci_name": "design_1_pr1hp_0_0",
+        "xci_path": "ip\\design_1_pr1hp_0_0\\design_1_pr1hp_0_0.xci",
+        "inst_hier_path": "pr1hp_0"
+      },
+      "pr2hp_0": {
+        "vlnv": "ulpgc.es:user:pr2hp:1.0",
+        "xci_name": "design_1_pr2hp_0_0",
+        "xci_path": "ip\\design_1_pr2hp_0_0\\design_1_pr2hp_0_0.xci",
+        "inst_hier_path": "pr2hp_0"
+      }
+    },
+    "interface_nets": {
+      "microblaze_mcs_0_UART": {
+        "interface_ports": [
+          "usb_uart",
+          "microblaze_mcs_0/UART"
+        ]
+      }
+    },
+    "nets": {
+      "clock_rtl_1": {
+        "ports": [
+          "clk100",
+          "microblaze_mcs_0/Clk",
+          "pr1hp_0/clk100",
+          "pr2hp_0/clk100"
+        ]
+      },
+      "microblaze_mcs_0_GPIO1_tri_o": {
+        "ports": [
+          "microblaze_mcs_0/GPIO1_tri_o",
+          "pr1hp_0/bin",
+          "pr2hp_0/f"
+        ]
+      },
+      "pr1hp_0_an": {
+        "ports": [
+          "pr1hp_0/an",
+          "an"
+        ]
+      },
+      "pr1hp_0_sseg": {
+        "ports": [
+          "pr1hp_0/sseg",
+          "sseg"
+        ]
+      },
+      "pr2hp_0_sout": {
+        "ports": [
+          "pr2hp_0/sout",
+          "sout"
+        ]
+      },
+      "reset_rtl_1": {
+        "ports": [
+          "rst_n",
+          "microblaze_mcs_0/Reset",
+          "pr1hp_0/rst_n",
+          "pr2hp_0/rst_n"
+        ]
+      }
+    }
+  }
+}

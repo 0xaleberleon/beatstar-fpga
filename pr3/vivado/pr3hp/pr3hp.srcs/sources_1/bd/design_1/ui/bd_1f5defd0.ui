@@ -1,0 +1,47 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.897468",
+   "Default View_TopLeft":"-153,-62",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
+#  -string -flagsOSRD
+preplace port port-id_rst_n -pg 1 -lvl 0 -x 0 -y 120 -defaultsOSRD
+preplace port port-id_vsync -pg 1 -lvl 3 -x 550 -y 90 -defaultsOSRD
+preplace port port-id_hsync -pg 1 -lvl 3 -x 550 -y 70 -defaultsOSRD
+preplace port port-id_clk100 -pg 1 -lvl 0 -x 0 -y 20 -defaultsOSRD
+preplace portBus g -pg 1 -lvl 3 -x 550 -y 260 -defaultsOSRD
+preplace portBus r -pg 1 -lvl 3 -x 550 -y 240 -defaultsOSRD
+preplace portBus b -pg 1 -lvl 3 -x 550 -y 280 -defaultsOSRD
+preplace portBus note2_y -pg 1 -lvl 0 -x 0 -y 350 -defaultsOSRD
+preplace portBus note1_track -pg 1 -lvl 0 -x 0 -y 250 -defaultsOSRD
+preplace portBus note0_track -pg 1 -lvl 0 -x 0 -y 230 -defaultsOSRD
+preplace portBus note3_track -pg 1 -lvl 0 -x 0 -y 290 -defaultsOSRD
+preplace portBus note2_track -pg 1 -lvl 0 -x 0 -y 270 -defaultsOSRD
+preplace portBus note1_y -pg 1 -lvl 0 -x 0 -y 330 -defaultsOSRD
+preplace portBus note0_y -pg 1 -lvl 0 -x 0 -y 310 -defaultsOSRD
+preplace portBus note3_y -pg 1 -lvl 0 -x 0 -y 370 -defaultsOSRD
+preplace inst vgacontroller_0 -pg 1 -lvl 1 -x 130 -y 110 -defaultsOSRD
+preplace inst graphics_0 -pg 1 -lvl 2 -x 400 -y 260 -defaultsOSRD
+preplace netloc vgacontroller_0_px_x 1 1 1 250 130n
+preplace netloc vgacontroller_0_px_y 1 1 1 240 150n
+preplace netloc vgacontroller_0_video_on 1 1 1 260 110n
+preplace netloc graphics_0_g 1 2 1 NJ 260
+preplace netloc graphics_0_r 1 2 1 NJ 240
+preplace netloc graphics_0_b 1 2 1 NJ 280
+preplace netloc rst_n_0_1 1 0 1 NJ 120
+preplace netloc vgacontroller_0_vsync 1 1 2 NJ 90 NJ
+preplace netloc vgacontroller_0_hsync 1 1 2 NJ 70 NJ
+preplace netloc clk100_0_1 1 0 2 20 10 270J
+preplace netloc note2_y_0_1 1 0 2 NJ 350 NJ
+preplace netloc note1_track_0_1 1 0 2 NJ 250 NJ
+preplace netloc note0_track_0_1 1 0 2 NJ 230 NJ
+preplace netloc note3_track_0_1 1 0 2 NJ 290 NJ
+preplace netloc note2_track_0_1 1 0 2 NJ 270 NJ
+preplace netloc note1_y_0_1 1 0 2 NJ 330 NJ
+preplace netloc note0_y_0_1 1 0 2 NJ 310 NJ
+preplace netloc note3_y_0_1 1 0 2 NJ 370 NJ
+levelinfo -pg 1 0 130 400 550
+pagesize -pg 1 -db -bbox -sgen -170 0 640 430
+"
+}
+

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="pr2hp_platform_sw" location="U:/vitis/pr2hp_platform_sw" platform="U:/vitis/pr2hp_platform/export/pr2hp_platform/pr2hp_platform.xpfm" platformUID="xilinx:nexys4_ddr::0.0(custom)" systemProject="pr2hp_platform_sw_system" sysConfig="pr2hp_platform" runtime="cpp" cpu="standalone_microblaze_mcs_0_microblaze_I" cpuInstance="microblaze_mcs_0_microblaze_I" os="standalone" mssSignature="f105f2c4f5567d85122b670493e2bd1d">
+  <configuration name="Debug" id="xilinx.gnu.mb.exe.debug.445217101">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.mb.exe.release.1522469534" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="hello_world"/>
+</sdkproject:SdkProject>

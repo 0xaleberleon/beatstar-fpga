@@ -1,0 +1,80 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.125898",
+   "Default View_TopLeft":"-167,-1462",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
+#  -string -flagsOSRD
+preplace port usb_uart -pg 1 -lvl 6 -x 1800 -y 80 -defaultsOSRD
+preplace port port-id_clk100 -pg 1 -lvl 0 -x 0 -y 570 -defaultsOSRD
+preplace port port-id_rst_n -pg 1 -lvl 0 -x 0 -y 650 -defaultsOSRD
+preplace port port-id_vsync -pg 1 -lvl 6 -x 1800 -y 540 -defaultsOSRD
+preplace port port-id_hsync -pg 1 -lvl 6 -x 1800 -y 520 -defaultsOSRD
+preplace portBus player_track2 -pg 1 -lvl 0 -x 0 -y 290 -defaultsOSRD
+preplace portBus start -pg 1 -lvl 0 -x 0 -y 210 -defaultsOSRD
+preplace portBus sel -pg 1 -lvl 0 -x 0 -y 230 -defaultsOSRD
+preplace portBus player_track0 -pg 1 -lvl 0 -x 0 -y 250 -defaultsOSRD
+preplace portBus player_track1 -pg 1 -lvl 0 -x 0 -y 270 -defaultsOSRD
+preplace portBus led -pg 1 -lvl 6 -x 1800 -y 840 -defaultsOSRD
+preplace portBus rgb_led -pg 1 -lvl 6 -x 1800 -y 940 -defaultsOSRD
+preplace portBus an -pg 1 -lvl 6 -x 1800 -y 710 -defaultsOSRD
+preplace portBus sseg -pg 1 -lvl 6 -x 1800 -y 730 -defaultsOSRD
+preplace portBus g -pg 1 -lvl 6 -x 1800 -y 580 -defaultsOSRD
+preplace portBus r -pg 1 -lvl 6 -x 1800 -y 560 -defaultsOSRD
+preplace portBus b -pg 1 -lvl 6 -x 1800 -y 600 -defaultsOSRD
+preplace inst microblaze_0 -pg 1 -lvl 3 -x 860 -y 350 -defaultsOSRD
+preplace inst microblaze_0_local_memory -pg 1 -lvl 4 -x 1300 -y 340 -defaultsOSRD
+preplace inst mdm_1 -pg 1 -lvl 2 -x 490 -y 350 -defaultsOSRD
+preplace inst rst_Clk_100M -pg 1 -lvl 1 -x 200 -y 670 -defaultsOSRD
+preplace inst iomodule_0 -pg 1 -lvl 5 -x 1630 -y 120 -defaultsOSRD
+preplace inst xlconcat_0 -pg 1 -lvl 1 -x 200 -y 250 -defaultsOSRD
+preplace inst xlslice_0 -pg 1 -lvl 5 -x 1630 -y 840 -defaultsOSRD
+preplace inst xlslice_1 -pg 1 -lvl 5 -x 1630 -y 940 -defaultsOSRD
+preplace inst xlslice_2 -pg 1 -lvl 4 -x 1300 -y 740 -defaultsOSRD
+preplace inst pr1hp_0 -pg 1 -lvl 5 -x 1630 -y 720 -defaultsOSRD
+preplace inst pr3hpAXI_0 -pg 1 -lvl 5 -x 1630 -y 560 -defaultsOSRD
+preplace inst microblaze_0_axi_periph -pg 1 -lvl 4 -x 1300 -y 540 -defaultsOSRD
+preplace inst system_ila_0 -pg 1 -lvl 5 -x 1630 -y 380 -defaultsOSRD
+preplace netloc In0_0_1 1 0 1 NJ 210
+preplace netloc In1_0_1 1 0 1 NJ 230
+preplace netloc In2_0_1 1 0 1 NJ 250
+preplace netloc In3_0_1 1 0 1 NJ 270
+preplace netloc In4_0_1 1 0 1 NJ 290
+preplace netloc iomodule_0_GPO1 1 3 3 1150 660 1480 260 1760
+preplace netloc mdm_1_debug_sys_rst 1 0 3 30 420 NJ 420 600
+preplace netloc microblaze_0_Clk 1 0 5 20 570 NJ 570 610 570 1130 420 1470
+preplace netloc pr1hp_0_an 1 5 1 NJ 710
+preplace netloc pr1hp_0_sseg 1 5 1 NJ 730
+preplace netloc pr3hpAXI_0_b 1 5 1 NJ 600
+preplace netloc pr3hpAXI_0_g 1 5 1 NJ 580
+preplace netloc pr3hpAXI_0_hsync 1 5 1 NJ 520
+preplace netloc pr3hpAXI_0_r 1 5 1 NJ 560
+preplace netloc pr3hpAXI_0_vsync 1 5 1 NJ 540
+preplace netloc rst_Clk_100M_bus_struct_reset 1 1 3 370 260 NJ 260 1120J
+preplace netloc rst_Clk_100M_mb_reset 1 1 2 380 430 620J
+preplace netloc rst_Clk_100M_peripheral_aresetn 1 1 4 NJ 710 NJ 710 1140 680 1500
+preplace netloc rst_Clk_100M_peripheral_reset 1 1 4 NJ 670 NJ 670 NJ 670 1460
+preplace netloc rst_n_1 1 0 1 NJ 650
+preplace netloc xlconcat_0_dout 1 1 5 N 250 NJ 250 NJ 250 NJ 250 1770
+preplace netloc xlslice_0_Dout 1 5 1 NJ 840
+preplace netloc xlslice_1_Dout 1 5 1 NJ 940
+preplace netloc xlslice_2_Dout 1 4 1 NJ 740
+preplace netloc iomodule_0_PIT1_Interrupt 1 4 2 1510 270 1750
+preplace netloc dlmb_v10_iomodule_0 1 4 1 1450 100n
+preplace netloc iomodule_0_INTC_Irq 1 2 4 620 240 NJ 240 NJ 240 1780
+preplace netloc iomodule_0_UART 1 5 1 NJ 80
+preplace netloc microblaze_0_M_AXI_DP 1 3 1 1100 370n
+preplace netloc microblaze_0_axi_periph_M00_AXI 1 4 1 1490 340n
+preplace netloc microblaze_0_debug 1 2 1 N 340
+preplace netloc microblaze_0_dlmb_1 1 3 1 1100 310n
+preplace netloc microblaze_0_ilmb_1 1 3 1 1110 330n
+levelinfo -pg 1 0 200 490 860 1300 1630 1800
+pagesize -pg 1 -db -bbox -sgen -170 0 1930 1000
+"
+}
+{
+   "da_axi4_cnt":"1",
+   "da_board_cnt":"2",
+   "da_iomodule_cnt":"1",
+   "da_mb_cnt":"1"
+}

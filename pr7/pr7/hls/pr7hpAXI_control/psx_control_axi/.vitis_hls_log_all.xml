@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vivadoHLSLog:LogRoot xmlns:vivadoHLSLog="www.xilinx.com/vivadoHLSLog">
+  <errorLogs>
+    <logs>
+      <synLog/>
+      <simLog/>
+      <mgLog/>
+      <packageLog/>
+      <csimLog/>
+    </logs>
+  </errorLogs>
+  <warningLogs>
+    <logs>
+      <synLog>
+        <logs message="WARNING: [RTGEN 206-101] Register 'psx_buttons_next' is power-on initialization." projectName="psx_control_axi" solutionName="solution1" date="2026-05-08T11:00:48.750+0100" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Register 'DATdata' is power-on initialization." projectName="psx_control_axi" solutionName="solution1" date="2026-05-08T11:00:48.703+0100" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Register 'byte_count' is power-on initialization." projectName="psx_control_axi" solutionName="solution1" date="2026-05-08T11:00:48.688+0100" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Register 'bit_count' is power-on initialization." projectName="psx_control_axi" solutionName="solution1" date="2026-05-08T11:00:48.657+0100" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Register 'cycle_counter' is power-on initialization." projectName="psx_control_axi" solutionName="solution1" date="2026-05-08T11:00:48.625+0100" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Register 'sclk_next' is power-on initialization." projectName="psx_control_axi" solutionName="solution1" date="2026-05-08T11:00:48.594+0100" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Register 'state' is power-on initialization." projectName="psx_control_axi" solutionName="solution1" date="2026-05-08T11:00:48.578+0100" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Port 'COM' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port." projectName="psx_control_axi" solutionName="solution1" date="2026-05-08T11:00:48.516+0100" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Port 'SCLK' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port." projectName="psx_control_axi" solutionName="solution1" date="2026-05-08T11:00:48.454+0100" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Port 'ATT' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port." projectName="psx_control_axi" solutionName="solution1" date="2026-05-08T11:00:48.422+0100" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low." projectName="psx_control_axi" solutionName="solution1" date="2026-05-08T11:00:48.375+0100" type="Warning"/>
+        <logs message="WARNING: [SYNCHK 200-23] psx_control_axi.cpp:56: variable-indexed range selection may cause suboptimal QoR." projectName="psx_control_axi" solutionName="solution1" date="2026-05-08T11:00:46.610+0100" type="Warning"/>
+      </synLog>
+      <simLog>
+        <logs message="WARNING: [COSIM 212-376] This design uses AXI slave interface and pipeline mode, which can result in simulation dead-lock and/or mismatching results (due to AXI slave FIFO sizing)." projectName="psx_control_axi" solutionName="solution1" date="2026-05-08T11:07:58.423+0100" type="Warning"/>
+      </simLog>
+      <mgLog/>
+      <packageLog>
+        <logs message="WARNING: [Board 49-91] Board repository path 'c:/herramientas/xilinx/vivado/2016.4/vivado-boards-master/new/board_files' does not exist, it will not be used to search board files.&#xD;&#xD;&#xA;ipx::create_core: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 457.070 ; gain = 179.098&#xD;" projectName="psx_control_axi" solutionName="solution1" date="2026-05-08T11:12:45.557+0100" type="Warning"/>
+      </packageLog>
+      <csimLog/>
+    </logs>
+  </warningLogs>
+</vivadoHLSLog:LogRoot>

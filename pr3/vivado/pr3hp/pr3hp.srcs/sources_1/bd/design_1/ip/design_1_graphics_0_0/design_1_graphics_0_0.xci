@@ -1,0 +1,57 @@
+{
+  "schema": "xilinx.com:schema:json_instance:1.0",
+  "ip_inst": {
+    "xci_name": "design_1_graphics_0_0",
+    "cell_name": "graphics_0",
+    "component_reference": "xilinx.com:module_ref:graphics:1.0",
+    "ip_revision": "1",
+    "gen_directory": "../../../../../../pr3hp.gen/sources_1/bd/design_1/ip/design_1_graphics_0_0",
+    "parameters": {
+      "component_parameters": {
+        "Component_Name": [ { "value": "design_1_graphics_0_0", "resolve_type": "user", "usage": "all" } ]
+      },
+      "project_parameters": {
+        "ARCHITECTURE": [ { "value": "artix7" } ],
+        "BASE_BOARD_PART": [ { "value": "digilentinc.com:nexys4_ddr:part0:1.1" } ],
+        "BOARD_CONNECTIONS": [ { "value": "" } ],
+        "DEVICE": [ { "value": "xc7a100t" } ],
+        "PACKAGE": [ { "value": "csg324" } ],
+        "PREFHDL": [ { "value": "VHDL" } ],
+        "SILICON_REVISION": [ { "value": "" } ],
+        "SIMULATOR_LANGUAGE": [ { "value": "MIXED" } ],
+        "SPEEDGRADE": [ { "value": "-1" } ],
+        "STATIC_POWER": [ { "value": "" } ],
+        "TEMPERATURE_GRADE": [ { "value": "" } ]
+      },
+      "runtime_parameters": {
+        "IPCONTEXT": [ { "value": "IP_Integrator" } ],
+        "IPREVISION": [ { "value": "1" } ],
+        "MANAGED": [ { "value": "TRUE" } ],
+        "OUTPUTDIR": [ { "value": "../../../../../../pr3hp.gen/sources_1/bd/design_1/ip/design_1_graphics_0_0" } ],
+        "SELECTEDSIMMODEL": [ { "value": "" } ],
+        "SHAREDDIR": [ { "value": "../../ipshared" } ],
+        "SWVERSION": [ { "value": "2023.1" } ],
+        "SYNTHESISFLOW": [ { "value": "OOC_HIERARCHICAL" } ]
+      }
+    },
+    "boundary": {
+      "ports": {
+        "clk100": [ { "direction": "in" } ],
+        "video_on": [ { "direction": "in" } ],
+        "px_x": [ { "direction": "in", "size_left": "10", "size_right": "0" } ],
+        "px_y": [ { "direction": "in", "size_left": "10", "size_right": "0" } ],
+        "note0_track": [ { "direction": "in", "size_left": "1", "size_right": "0" } ],
+        "note1_track": [ { "direction": "in", "size_left": "1", "size_right": "0" } ],
+        "note2_track": [ { "direction": "in", "size_left": "1", "size_right": "0" } ],
+        "note3_track": [ { "direction": "in", "size_left": "1", "size_right": "0" } ],
+        "note0_y": [ { "direction": "in", "size_left": "10", "size_right": "0" } ],
+        "note1_y": [ { "direction": "in", "size_left": "10", "size_right": "0" } ],
+        "note2_y": [ { "direction": "in", "size_left": "10", "size_right": "0" } ],
+        "note3_y": [ { "direction": "in", "size_left": "10", "size_right": "0" } ],
+        "r": [ { "direction": "out", "size_left": "3", "size_right": "0" } ],
+        "g": [ { "direction": "out", "size_left": "3", "size_right": "0" } ],
+        "b": [ { "direction": "out", "size_left": "3", "size_right": "0" } ]
+      }
+    }
+  }
+}

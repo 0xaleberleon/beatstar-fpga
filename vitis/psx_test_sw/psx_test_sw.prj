@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="psx_test_sw" location="U:/vitis/psx_test_sw" platform="U:/vitis/psx_test/export/psx_test/psx_test.xpfm" platformUID="xilinx:nexys4_ddr::0.0(custom)" systemProject="psx_test_sw_system" sysConfig="psx_test" runtime="cpp" cpu="standalone_microblaze_0" cpuInstance="microblaze_0" os="standalone" mssSignature="d8b42f5de2c06d5769adba44fa0b05a1">
+  <configuration name="Debug" id="xilinx.gnu.mb.exe.debug.1014892717">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.mb.exe.release.1208339675" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="empty_application"/>
+</sdkproject:SdkProject>

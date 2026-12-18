@@ -1,0 +1,66 @@
+# ---- Vivado: salida generada ----
+*.runs/
+*.cache/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.srcs/sources_1/bd/*/hdl/
+*.jou
+*.log
+*.str
+*.backup.jou
+*.backup.log
+.Xil/
+vivado*.zip
+hs_err_pid*
+
+# ---- Vivado: resultados de implementación ----
+*.bit
+*.bin
+*.ltx
+*.dcp
+*.rpt
+*.rpx
+*.wdb
+*.pb
+
+# ---- Vitis / SDK ----
+.metadata/
+RemoteSystemsTempFiles/
+IDE.log
+Debug/
+Release/
+export/
+logs/
+.log/
+tempdsa/
+resources/
+microblaze_0/
+*.elf
+*.map
+*.o
+*.d
+*.a
+*.xsa
+
+# ---- Vitis HLS ----
+**/solution*/syn/
+**/solution*/sim/
+**/solution*/impl/
+**/solution*/.autopilot/
+**/solution*/.debug/
+*.rpt.xml
+vitis_hls.log
+.apc/
+
+# ---- Comprimidos y material de terceros ----
+*.zip
+*.7z
+*.rar
+*.pdf
+
+# ---- Sistema operativo ----
+Thumbs.db
+desktop.ini
+.DS_Store

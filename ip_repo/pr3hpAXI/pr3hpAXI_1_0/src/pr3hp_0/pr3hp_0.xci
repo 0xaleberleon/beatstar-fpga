@@ -1,0 +1,70 @@
+{
+  "schema": "xilinx.com:schema:json_instance:1.0",
+  "ip_inst": {
+    "xci_name": "pr3hp_0",
+    "component_reference": "ulpgc.es:user:pr3hp:1.0",
+    "ip_revision": "2",
+    "gen_directory": ".",
+    "parameters": {
+      "component_parameters": {
+        "Component_Name": [ { "value": "pr3hp_0", "resolve_type": "user", "usage": "all" } ]
+      },
+      "project_parameters": {
+        "ARCHITECTURE": [ { "value": "artix7" } ],
+        "BASE_BOARD_PART": [ { "value": "digilentinc.com:nexys4_ddr:part0:1.1" } ],
+        "BOARD_CONNECTIONS": [ { "value": "" } ],
+        "DEVICE": [ { "value": "xc7a100t" } ],
+        "PACKAGE": [ { "value": "csg324" } ],
+        "PREFHDL": [ { "value": "VHDL" } ],
+        "SILICON_REVISION": [ { "value": "" } ],
+        "SIMULATOR_LANGUAGE": [ { "value": "MIXED" } ],
+        "SPEEDGRADE": [ { "value": "-1" } ],
+        "STATIC_POWER": [ { "value": "" } ],
+        "TEMPERATURE_GRADE": [ { "value": "" } ]
+      },
+      "runtime_parameters": {
+        "IPCONTEXT": [ { "value": "IP_Flow" } ],
+        "IPREVISION": [ { "value": "2" } ],
+        "MANAGED": [ { "value": "TRUE" } ],
+        "OUTPUTDIR": [ { "value": "." } ],
+        "SELECTEDSIMMODEL": [ { "value": "" } ],
+        "SHAREDDIR": [ { "value": "." } ],
+        "SWVERSION": [ { "value": "2023.1" } ],
+        "SYNTHESISFLOW": [ { "value": "OUT_OF_CONTEXT" } ]
+      }
+    },
+    "boundary": {
+      "ports": {
+        "b": [ { "direction": "out", "size_left": "3", "size_right": "0" } ],
+        "clk100": [ { "direction": "in" } ],
+        "g": [ { "direction": "out", "size_left": "3", "size_right": "0" } ],
+        "hsync": [ { "direction": "out" } ],
+        "note0_track": [ { "direction": "in", "size_left": "1", "size_right": "0" } ],
+        "note0_y": [ { "direction": "in", "size_left": "10", "size_right": "0" } ],
+        "note1_track": [ { "direction": "in", "size_left": "1", "size_right": "0" } ],
+        "note1_y": [ { "direction": "in", "size_left": "10", "size_right": "0" } ],
+        "note2_track": [ { "direction": "in", "size_left": "1", "size_right": "0" } ],
+        "note2_y": [ { "direction": "in", "size_left": "10", "size_right": "0" } ],
+        "note3_track": [ { "direction": "in", "size_left": "1", "size_right": "0" } ],
+        "note3_y": [ { "direction": "in", "size_left": "10", "size_right": "0" } ],
+        "r": [ { "direction": "out", "size_left": "3", "size_right": "0" } ],
+        "rst_n": [ { "direction": "in" } ],
+        "vsync": [ { "direction": "out" } ]
+      },
+      "interfaces": {
+        "RST.RST_N": {
+          "vlnv": "xilinx.com:signal:reset:1.0",
+          "abstraction_type": "xilinx.com:signal:reset_rtl:1.0",
+          "mode": "slave",
+          "parameters": {
+            "POLARITY": [ { "value": "ACTIVE_LOW", "value_src": "constant", "usage": "all" } ],
+            "INSERT_VIP": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "simulation.rtl", "is_ips_inferred": true, "is_static_object": false } ]
+          },
+          "port_maps": {
+            "RST": [ { "physical_name": "rst_n" } ]
+          }
+        }
+      }
+    }
+  }
+}

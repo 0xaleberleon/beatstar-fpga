@@ -1,0 +1,31 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.799373",
+   "Default View_TopLeft":"-91,-190",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
+#  -string -flagsOSRD
+preplace port port-id_clk100 -pg 1 -lvl 0 -x 0 -y 90 -defaultsOSRD
+preplace port port-id_rst_n -pg 1 -lvl 0 -x 0 -y 110 -defaultsOSRD
+preplace port port-id_hsync -pg 1 -lvl 3 -x 460 -y 60 -defaultsOSRD
+preplace port port-id_vsync -pg 1 -lvl 3 -x 460 -y 80 -defaultsOSRD
+preplace portBus g -pg 1 -lvl 3 -x 460 -y 160 -defaultsOSRD
+preplace portBus r -pg 1 -lvl 3 -x 460 -y 140 -defaultsOSRD
+preplace portBus b -pg 1 -lvl 3 -x 460 -y 180 -defaultsOSRD
+preplace inst vgacontroller_0 -pg 1 -lvl 1 -x 130 -y 100 -defaultsOSRD
+preplace inst vgatest_0 -pg 1 -lvl 2 -x 350 -y 160 -defaultsOSRD
+preplace netloc vgacontroller_0_video_on 1 1 1 260 100n
+preplace netloc vgacontroller_0_px_x 1 1 1 250 120n
+preplace netloc vgacontroller_0_px_y 1 1 1 240 140n
+preplace netloc clk100_0_1 1 0 1 NJ 90
+preplace netloc rst_n_0_1 1 0 1 NJ 110
+preplace netloc vgatest_0_g 1 2 1 NJ 160
+preplace netloc vgatest_0_r 1 2 1 NJ 140
+preplace netloc vgatest_0_b 1 2 1 NJ 180
+preplace netloc vgacontroller_0_hsync 1 1 2 NJ 60 NJ
+preplace netloc vgacontroller_0_vsync 1 1 2 NJ 80 NJ
+levelinfo -pg 1 0 130 350 460
+pagesize -pg 1 -db -bbox -sgen -90 0 560 240
+"
+}
+

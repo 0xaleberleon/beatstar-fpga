@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vivadoHLSLog:LogRoot xmlns:vivadoHLSLog="www.xilinx.com/vivadoHLSLog">
+  <errorLogs>
+    <logs>
+      <synLog/>
+      <simLog/>
+      <mgLog/>
+      <packageLog/>
+      <csimLog/>
+    </logs>
+  </errorLogs>
+  <warningLogs>
+    <logs>
+      <synLog>
+        <logs message="WARNING: [RTGEN 206-101] Register 'digit' is power-on initialization." projectName="pr1hpAXI_HLS" solutionName="solution1" date="2026-05-14T13:59:30.550+0100" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Register 'refresh_count' is power-on initialization." projectName="pr1hpAXI_HLS" solutionName="solution1" date="2026-05-14T13:59:30.515+0100" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Port 'sseg' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port." projectName="pr1hpAXI_HLS" solutionName="solution1" date="2026-05-14T13:59:30.452+0100" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Port 'an' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port." projectName="pr1hpAXI_HLS" solutionName="solution1" date="2026-05-14T13:59:30.404+0100" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low." projectName="pr1hpAXI_HLS" solutionName="solution1" date="2026-05-14T13:59:30.333+0100" type="Warning"/>
+        <logs message="WARNING: [SYNCHK 200-23] C:/Users/gitthp2510/Downloads/pr1hpAXI_HLS/pr1hpAXI_HLS/pr1hpAXI_HLS.cpp:31: variable-indexed range selection may cause suboptimal QoR." projectName="pr1hpAXI_HLS" solutionName="solution1" date="2026-05-14T13:59:28.187+0100" type="Warning"/>
+      </synLog>
+      <simLog/>
+      <mgLog/>
+      <packageLog/>
+      <csimLog/>
+    </logs>
+  </warningLogs>
+</vivadoHLSLog:LogRoot>

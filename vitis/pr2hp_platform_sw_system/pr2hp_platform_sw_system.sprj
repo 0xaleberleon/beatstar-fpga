@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="ASCII"?>
+<systemproject:SystemProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" xmlns:systemproject="http://www.xilinx.com/systemproject" name="pr2hp_platform_sw_system" platform="U:/vitis/pr2hp_platform/export/pr2hp_platform/pr2hp_platform.xpfm" platformUID="xilinx:nexys4_ddr::0.0(custom)" sysConfig="pr2hp_platform" runtime="cpp" rootFSLocation="" linuxImage="" sysroot="">
+  <configuration name="Debug" id="com.xilinx.sdx.system.managedbuilder.debugConfiguration.458217830">
+    <configBuildOptions xsi:type="systemproject:SystemOptions">
+      <applications name="pr2hp_platform_sw" domainName="standalone_microblaze_mcs_0_microblaze_I" domainPrettyName="standalone_microblaze_mcs_0_microblaze_I" appBuildConfig="Debug"/>
+      <options xsi:type="sdkproject:SdkOptions" generateSdCard="true"/>
+    </configBuildOptions>
+  </configuration>
+  <configuration name="Release" id="com.xilinx.sdx.system.managedbuilder.releaseConfiguration.84539175">
+    <configBuildOptions xsi:type="systemproject:SystemOptions">
+      <applications name="pr2hp_platform_sw" domainName="standalone_microblaze_mcs_0_microblaze_I" domainPrettyName="standalone_microblaze_mcs_0_microblaze_I" appBuildConfig="Release"/>
+      <options xsi:type="sdkproject:SdkOptions" generateSdCard="true"/>
+    </configBuildOptions>
+  </configuration>
+</systemproject:SystemProject>

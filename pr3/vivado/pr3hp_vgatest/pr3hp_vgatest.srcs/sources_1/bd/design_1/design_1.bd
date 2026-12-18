@@ -1,0 +1,173 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0xA64A8CD3753690A1",
+      "device": "xc7a100tcsg324-1",
+      "gen_directory": "../../../../pr3hp_vgatest.gen/sources_1/bd/design_1",
+      "name": "design_1",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2023.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "vgacontroller_0": "",
+      "vgatest_0": ""
+    },
+    "ports": {
+      "clk100": {
+        "direction": "I"
+      },
+      "rst_n": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
+      },
+      "g": {
+        "direction": "O",
+        "left": "3",
+        "right": "0"
+      },
+      "r": {
+        "direction": "O",
+        "left": "3",
+        "right": "0"
+      },
+      "b": {
+        "direction": "O",
+        "left": "3",
+        "right": "0"
+      },
+      "hsync": {
+        "direction": "O"
+      },
+      "vsync": {
+        "direction": "O"
+      }
+    },
+    "components": {
+      "vgacontroller_0": {
+        "vlnv": "xilinx.com:module_ref:vgacontroller:1.0",
+        "xci_name": "design_1_vgacontroller_0_0",
+        "xci_path": "ip\\design_1_vgacontroller_0_0\\design_1_vgacontroller_0_0.xci",
+        "inst_hier_path": "vgacontroller_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "vgacontroller",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk100": {
+            "direction": "I"
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "hsync": {
+            "direction": "O"
+          },
+          "vsync": {
+            "direction": "O"
+          },
+          "video_on": {
+            "direction": "O"
+          },
+          "px_x": {
+            "direction": "O",
+            "left": "10",
+            "right": "0"
+          },
+          "px_y": {
+            "direction": "O",
+            "left": "10",
+            "right": "0"
+          }
+        }
+      },
+      "vgatest_0": {
+        "vlnv": "xilinx.com:user:vgatest:1.0",
+        "xci_name": "design_1_vgatest_0_0",
+        "xci_path": "ip\\design_1_vgatest_0_0\\design_1_vgatest_0_0.xci",
+        "inst_hier_path": "vgatest_0"
+      }
+    },
+    "nets": {
+      "clk100_0_1": {
+        "ports": [
+          "clk100",
+          "vgacontroller_0/clk100"
+        ]
+      },
+      "rst_n_0_1": {
+        "ports": [
+          "rst_n",
+          "vgacontroller_0/rst_n"
+        ]
+      },
+      "vgacontroller_0_hsync": {
+        "ports": [
+          "vgacontroller_0/hsync",
+          "hsync"
+        ]
+      },
+      "vgacontroller_0_px_x": {
+        "ports": [
+          "vgacontroller_0/px_x",
+          "vgatest_0/px_x"
+        ]
+      },
+      "vgacontroller_0_px_y": {
+        "ports": [
+          "vgacontroller_0/px_y",
+          "vgatest_0/px_y"
+        ]
+      },
+      "vgacontroller_0_video_on": {
+        "ports": [
+          "vgacontroller_0/video_on",
+          "vgatest_0/video_on"
+        ]
+      },
+      "vgacontroller_0_vsync": {
+        "ports": [
+          "vgacontroller_0/vsync",
+          "vsync"
+        ]
+      },
+      "vgatest_0_b": {
+        "ports": [
+          "vgatest_0/b",
+          "b"
+        ]
+      },
+      "vgatest_0_g": {
+        "ports": [
+          "vgatest_0/g",
+          "g"
+        ]
+      },
+      "vgatest_0_r": {
+        "ports": [
+          "vgatest_0/r",
+          "r"
+        ]
+      }
+    }
+  }
+}
